@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saad Sawash</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Saad Sawash, software engineer and solutions engineer in Kirkuk, Iraq. React, TypeScript, Python.">
+<link rel="canonical" href="https://saadsawash.com/">
+<meta property="og:title" content="Saad Sawash">
+<meta property="og:description" content="Software Engineer and Solutions Engineer. React, TypeScript, Python. Kirkuk, Iraq.">
+<meta property="og:url" content="https://saadsawash.com/">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f3a5f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+<style>
+/* Layout: one narrow reading column, CV order, nothing else */
+:root {
+  --bg: #fbfcfd;
+  --surface: #f1f4f8;
+  --fg: #18202b;
+  --muted: #566273;
+  --line: #dde3ea;
+  --accent: #1f3a5f;
+  --accent-ink: #ffffff;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11161d; --surface: #19212b; --fg: #e6ebf1; --muted: #9aa7b6;
+    --line: #2a3441; --accent: #8fb3e0; --accent-ink: #0f1722; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #19212b; --fg: #e6ebf1; --muted: #9aa7b6;
+  --line: #2a3441; --accent: #8fb3e0; --accent-ink: #0f1722; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+}
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-block: 3.5rem 2.5rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; line-height: 1.25; }
+h1 { font-size: clamp(2rem, 6vw, 2.6rem); letter-spacing: -0.02em; }
+h2 {
+  font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--accent); padding-bottom: 0.5rem; border-bottom: 1px solid var(--line);
+}
+h3 { font-size: 1.05rem; }
+p, ul { margin: 0; }
+section { display: flex; flex-direction: column; gap: 1rem; }
+
+header { display: flex; flex-direction: column; gap: 0.6rem; }
+.headline { font-size: 1.15rem; color: var(--fg); }
+.place { color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.6rem; }
+.btn {
+  display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 1rem;
+  border: 1px solid var(--line); border-radius: 6px; text-decoration: none;
+  color: var(--fg); background: var(--surface); font-weight: 600; font-size: 0.95rem;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn:hover { border-color: var(--accent); }
+
+.about { max-width: 65ch; }
+
+.jobs { display: flex; flex-direction: column; gap: 1.75rem; }
+.job { display: flex; flex-direction: column; gap: 0.4rem; }
+.job-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.15rem 1rem; }
+.job-top h3 span { font-weight: 400; color: var(--muted); }
+.meta { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.job ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.3rem; }
+
+dl { margin: 0; display: grid; grid-template-columns: 8rem 1fr; gap: 0.6rem 1rem; }
+dt { font-weight: 600; }
+dd { margin: 0; min-width: 0; }
+@media (max-width: 30rem) {
+  dl { grid-template-columns: 1fr; gap: 0.15rem; }
+  dd { margin-bottom: 0.6rem; }
+}
+
+footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Saad Sawash</h1>
+    <p class="headline">Software Engineer · Solutions Engineer · React, TypeScript, Python</p>
+    <p class="place">Kirkuk, Iraq</p>
+    <div class="links">
+      <a class="btn primary" href="Saad-Sawash-CV.pdf">Download CV (PDF)</a>
+      <a class="btn" href="https://linkedin.com/in/saadsawash" rel="noopener">LinkedIn</a>
+      <a class="btn" href="mailto:saad@saadsawash.com">saad@saadsawash.com</a>
+    </div>
+  </header>
+
+  <section aria-labelledby="about">
+    <h2 id="about">About</h2>
+    <p class="about">Software engineer with full-stack and frontend experience on remote teams for US companies, now a Solutions Engineer working between clients and engineering. I turn business requirements into shipped solutions with React, Next.js, Node.js, Django and Shopify, using AI-assisted workflows while staying responsible for quality.</p>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <div class="jobs">
+      <article class="job">
+        <div class="job-top">
+          <h3>Solutions Engineer <span>· AvoCore Group</span></h3>
+          <p class="meta">Sep 2025 – Present · Part-time, remote</p>
+        </div>
+        <ul>
+          <li>Technical and business point of contact for e-commerce clients, turning goals into plans and coordinating engineering and marketing teams.</li>
+          <li>Led the build of a structured Shopify catalog of 2,400+ products for a US lab-equipment retailer, with product types, filters and comparison tables.</li>
+          <li>Ran Amazon Seller Central operations and performance reporting for a US consumer-electronics brand.</li>
+          <li>Contribute to web development with React, Next.js, TypeScript and Django.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <div class="job-top">
+          <h3>Frontend Developer <span>· YURA Health</span></h3>
+          <p class="meta">Nov 2023 – May 2025 · Contract, remote</p>
+        </div>
+        <ul>
+          <li>Led the React build of a multi-page health-provider dashboard from Figma, with REST APIs and Google Maps search and filtering.</li>
+          <li>Delivered a responsive marketing site from scratch with WCAG accessibility and sub-1.5s load times.</li>
+          <li>Cut design-to-production turnaround by about 30% by clarifying requirements early with backend and design teams.</li>
+          <li>Set the frontend architecture with Storybook, Axios and TanStack Query.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <div class="job-top">
+          <h3>Full-Stack Developer <span>· Horizon Labs</span></h3>
+          <p class="meta">Aug 2022 – Nov 2023 · Contract, remote</p>
+        </div>
+        <ul>
+          <li>Built end-to-end features for Corros, an event-planning app (React, TypeScript, Express, PostgreSQL), including Stripe payments for 300+ early users.</li>
+          <li>Built configuration panels and backend features for Rapic, a Heroku-style platform-as-a-service.</li>
+          <li>Shipped features 20–30% ahead of sprint deadlines and fixed 50+ bugs across both products.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <div class="job-top">
+          <h3>Coding Trainer <span>· Gate</span></h3>
+          <p class="meta">Sep 2020 – Aug 2022 · Full-time, Kirkuk</p>
+        </div>
+        <ul>
+          <li>Taught Python, C++, algorithms and OOP to learners aged 13 to 40+; my tech-day talk drew the largest audience of the event.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl>
+      <dt>Frontend</dt><dd>JavaScript, TypeScript, React, Next.js, HTML, CSS, MUI, Ant Design, Storybook, TanStack Query, Figma</dd>
+      <dt>Backend</dt><dd>Node.js, Express, Python, Django, PostgreSQL, REST APIs, Stripe</dd>
+      <dt>Other</dt><dd>Shopify, Amazon Seller Central, requirements analysis, Git, Jira, AI-assisted development (Claude Code)</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education and certifications</h2>
+    <dl>
+      <dt>2017 – 2020</dt><dd>BSc Computer Science, University of Kirkuk</dd>
+      <dt>Feb 2024</dt><dd>Meta Back-End Developer Certificate (Coursera)</dd>
+      <dt>Apr 2024</dt><dd>EF SET English 94/100, C2</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="languages">
+    <h2 id="languages">Languages</h2>
+    <p>Turkmen (native), Arabic and Turkish (native or bilingual), English (C2), Kurdish (learning)</p>
+  </section>
+
+  <footer>© 2026 Saad Sawash</footer>
+</main>
+</body>
+</html>
